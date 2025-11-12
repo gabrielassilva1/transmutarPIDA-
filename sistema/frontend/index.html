@@ -2,44 +2,67 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Transmutar Velas - Velas artesanais | aroma & design</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Transmutar Velas - Velas artesanais premium com aromas exclusivos. Design sofisticado e qualidade incomparável.">
+    <meta name="keywords" content="velas artesanais, velas aromáticas, velas decorativas, presentes, aromaterapia">
+    <meta name="theme-color" content="#667eea">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Transmutar Velas - Aromas que Transformam">
+    <meta property="og:description" content="Velas artesanais premium com design sofisticado">
+    <meta property="og:image" content="images/Logo_page-0001.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    
+    <title>Transmutar Velas - Velas Artesanais Premium | Aroma & Design</title>
+    
+    <!-- Styles -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Mercado Pago SDK -->
+    <script src="https://sdk.mercadopago.com/js/v2"></script>
+    
+    <!-- Preconnect para performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
 </head>
 <body>
-    <!-- WhatsApp Float -->
-    <a href="https://wa.me/5561995521134" class="whatsapp-float" target="_blank">
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5561995521134" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contato via WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation">
         <div class="container">
             <!-- Logo -->
-            <a class="navbar-brand" href="#home">
-                <img src="images/Logo_page-0001.jpg" alt="Transmutar Velas" class="logo">
+            <a class="navbar-brand" href="#home" aria-label="Transmutar Velas - Página Inicial">
+                <img src="images/Logo_page-0001.jpg" alt="Logo Transmutar Velas" class="logo">
                 <span class="brand-text">
                     <strong>Transmutar Velas</strong>
                     <small class="tagline">Velas artesanais - aroma & design</small>
                 </span>
             </a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação">
                 <span class="navbar-toggler-icon"></span>
             </button>
             
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="#home">Inicio</a>
+                        <a class="nav-link" href="#home">Início</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#produtos">Produtos</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#quem-somos">Quem somos</a>
+                        <a class="nav-link" href="#quem-somos">Quem Somos</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#contato">Contato</a>
@@ -48,13 +71,13 @@
                         <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#pedidosModal">Meus Pedidos</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link cart-icon" href="#" onclick="abrirCarrinho()">
+                        <a class="nav-link cart-icon" href="#" onclick="abrirCarrinho()" aria-label="Abrir carrinho de compras">
                             <i class="fas fa-shopping-cart"></i>
-                            <span class="badge" id="carrinho-count">0</span>
+                            <span class="badge" id="carrinho-count" aria-label="Itens no carrinho">0</span>
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal" aria-label="Login de usuário">
                             <i class="fas fa-user"></i>
                         </a>
                     </li>
@@ -65,49 +88,55 @@
 
     <!-- Hero Carousel -->
     <section id="home" class="hero-carousel">
-        <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div id="mainCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
             <div class="carousel-indicators">
-                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
-                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
-                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
             </div>
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="images/IMG-20200709-WA0017.jpg" class="d-block w-100" alt="Velas Aromáticas">
+                    <img src="images/IMG-20200709-WA0017.jpg" class="d-block w-100" alt="Velas Aromáticas Exclusivas">
                     <div class="carousel-caption">
-                        <h1 class="display-4 fw-bold">Aromas que Transformam</h1>
-                        <p class="lead">Descubra a magia das velas artesanais com aromas exclusivos</p>
-                        <a href="#produtos" class="btn btn-primary btn-lg">Explorar Coleção</a>
+                        <h1 class="display-3 fw-bold">Aromas que Transformam</h1>
+                        <p class="lead">Descubra a magia das velas artesanais com fragrâncias exclusivas</p>
+                        <a href="#produtos" class="btn btn-primary btn-lg">
+                            <i class="fas fa-sparkles me-2"></i>Explorar Coleção
+                        </a>
                     </div>
                 </div>
                 <div class="carousel-item">
-                    <img src="images/IMG-20200709-WA0019.jpg" class="d-block w-100" alt="Velas Decorativas">
+                    <img src="images/IMG-20200709-WA0019.jpg" class="d-block w-100" alt="Velas Decorativas Premium">
                     <div class="carousel-caption">
-                        <h1 class="display-4 fw-bold">Design & Elegância</h1>
-                        <p class="lead">Peças únicas que complementam sua decoração</p>
-                        <a href="#produtos" class="btn btn-primary btn-lg">Ver Produtos</a>
+                        <h1 class="display-3 fw-bold">Design & Elegância</h1>
+                        <p class="lead">Peças únicas que complementam sua decoração com sofisticação</p>
+                        <a href="#produtos" class="btn btn-primary btn-lg">
+                            <i class="fas fa-eye me-2"></i>Ver Produtos
+                        </a>
                     </div>
                 </div>
                 <div class="carousel-item">
-                    <img src="images/IMG-20200709-WA0022.jpg" class="d-block w-100" alt="Presentes Especiais">
+                    <img src="images/IMG-20200709-WA0022.jpg" class="d-block w-100" alt="Kits Presentes Especiais">
                     <div class="carousel-caption">
-                        <h1 class="display-4 fw-bold">Presentes Memoráveis</h1>
-                        <p class="lead">Presenteie com estilo e sofisticação</p>
-                        <a href="#produtos" class="btn btn-primary btn-lg">Comprar Agora</a>
+                        <h1 class="display-3 fw-bold">Presentes Memoráveis</h1>
+                        <p class="lead">Presenteie com estilo, sofisticação e significado</p>
+                        <a href="#produtos" class="btn btn-primary btn-lg">
+                            <i class="fas fa-gift me-2"></i>Comprar Agora
+                        </a>
                     </div>
                 </div>
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon"></span>
+            <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev" aria-label="Slide anterior">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
             </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon"></span>
+            <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next" aria-label="Próximo slide">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
             </button>
         </div>
     </section>
 
     <!-- Categorias de Velas -->
-    <section id="categorias" class="categorias-section py-5">
+    <section id="categorias" class="categorias-section">
         <div class="container">
             <div class="text-center mb-5">
                 <h2 class="section-title">Nossas Categorias</h2>
@@ -115,54 +144,66 @@
             </div>
             <div class="row g-4">
                 <!-- Categoria 1 -->
-                <div class="col-md-3">
-                    <div class="category-card">
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card" onclick="filtrarProdutos('aromática')">
                         <div class="category-image">
-                            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Aromáticas">
+                            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Velas Aromáticas" loading="lazy">
                         </div>
                         <div class="category-content">
                             <h4>Velas Aromáticas</h4>
                             <p>Aromas terapêuticos para relaxamento e bem-estar</p>
-                            <button class="btn btn-outline" onclick="filtrarProdutos('aromática')">Explorar</button>
+                            <button class="btn btn-outline" type="button">
+                                <i class="fas fa-arrow-right me-2"></i>Explorar
+                            </button>
                         </div>
                     </div>
                 </div>
                 <!-- Categoria 2 -->
-                <div class="col-md-3">
-                    <div class="category-card">
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card" onclick="filtrarProdutos('decorativa')">
                         <div class="category-image">
-                            <img src="https://images.unsplash.com/photo-1578948856697-db91d246b7b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Decorativas">
+                            <img src="https://images.unsplash.com/photo-1578948856697-db91d246b7b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Velas Decorativas" loading="lazy">
                         </div>
                         <div class="category-content">
                             <h4>Velas Decorativas</h4>
                             <p>Design único para complementar sua decoração</p>
-                            <button class="btn btn-outline" onclick="filtrarProdutos('decorativa')">Explorar</button>
+                            <button class="btn btn-outline" type="button">
+                                <i class="fas fa-arrow-right me-2"></i>Explorar
+                            </button>
                         </div>
                     </div>
                 </div>
                 <!-- Categoria 3 -->
-                <div class="col-md-3">
-                    <div class="category-card">
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card" onclick="filtrarProdutos('terapêutica')">
                         <div class="category-image">
-                            <img src="https://images.unsplash.com/photo-1580999408292-998ef14d8c64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Terapêuticas">
+                            <img src="https://images.unsplash.com/photo-1580999408292-998ef14d8c64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Velas Terapêuticas" loading="lazy">
                         </div>
                         <div class="category-content">
                             <h4>Velas Terapêuticas</h4>
                             <p>Benefícios para saúde mental e emocional</p>
-                            <button class="btn btn-outline" onclick="filtrarProdutos('terapêutica')">Explorar</button>
+                            <button class="btn btn-outline" type="button">
+                                <i class="fas fa-arrow-right me-2"></i>Explorar
+                            </button>
                         </div>
                     </div>
                 </div>
                 <!-- Categoria 4 -->
-                <div class="col-md-3">
-                    <div class="category-card">
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card" onclick="filtrarProdutos('presentes')">
                         <div class="category-image">
-                            <img src="https://images.unsplash.com/photo-1545235612-85c8b18258d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Presentes">
+                            <img src="https://images.unsplash.com/photo-1545235612-85c8b18258d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                 alt="Kits Presente" loading="lazy">
                         </div>
                         <div class="category-content">
                             <h4>Kits Presente</h4>
                             <p>Combinações especiais para presentear</p>
-                            <button class="btn btn-outline" onclick="filtrarProdutos('presentes')">Explorar</button>
+                            <button class="btn btn-outline" type="button">
+                                <i class="fas fa-arrow-right me-2"></i>Explorar
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -171,56 +212,57 @@
     </section>
 
     <!-- Produtos em Destaque -->
-    <section id="produtos" class="products-section py-5">
+    <section id="produtos" class="products-section">
         <div class="container">
             <div class="text-center mb-5">
                 <h2 class="section-title">Nossas Velas</h2>
-                <p class="section-subtitle">Descubra nossa coleção exclusiva</p>
+                <p class="section-subtitle">Descubra nossa coleção exclusiva de velas premium</p>
                 
                 <!-- Filtros de Categoria -->
                 <div class="row justify-content-center mb-4">
                     <div class="col-auto">
-                        <div class="btn-group" role="group">
+                        <div class="btn-group" role="group" aria-label="Filtros de categoria">
                             <button type="button" class="btn btn-outline active" onclick="filtrarProdutos('todos')">
-                                Todos
+                                <i class="fas fa-th me-2"></i>Todos
                             </button>
                             <button type="button" class="btn btn-outline" onclick="filtrarProdutos('aromática')">
-                                Aromáticas
+                                <i class="fas fa-leaf me-2"></i>Aromáticas
                             </button>
                             <button type="button" class="btn btn-outline" onclick="filtrarProdutos('decorativa')">
-                                Decorativas
+                                <i class="fas fa-palette me-2"></i>Decorativas
                             </button>
                             <button type="button" class="btn btn-outline" onclick="filtrarProdutos('terapêutica')">
-                                Terapêuticas
+                                <i class="fas fa-spa me-2"></i>Terapêuticas
                             </button>
                             <button type="button" class="btn btn-outline" onclick="filtrarProdutos('presentes')">
-                                Presentes
+                                <i class="fas fa-gift me-2"></i>Presentes
                             </button>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="row" id="lista-produtos">
+            <div class="row" id="lista-produtos" role="list">
                 <!-- Produtos carregados via JavaScript -->
             </div>
         </div>
     </section>
 
     <!-- Quem Somos -->
-    <section id="quem-somos" class="about-section py-5">
+    <section id="quem-somos" class="about-section">
         <div class="container">
-            <div class="row align-items-center">
+            <div class="row align-items-center g-5">
                 <div class="col-lg-6">
                     <div class="about-image">
-                        <img src="images/foto-quem-somos.jpg" alt="Nossa História" class="img-fluid rounded-3 shadow">
+                        <img src="images/foto-quem-somos.jpg" alt="Nossa História - Transmutar Velas" 
+                             class="img-fluid" loading="lazy">
                     </div>
                 </div>
                 <div class="col-lg-6">
                     <div class="about-content">
-                        <h2 class="section-title">Quem Somos</h2>
+                        <h2 class="section-title text-start">Quem Somos</h2>
                         <p class="lead">Transformando ambientes através da luz e do aroma desde 2018.</p>
-                        <p>A Transmutar Velas nasceu do amor pela arte da cera e da crença de que pequenas luzes podem transformar grandes espaços. Cada vela é cuidadosamente elaborada com materiais 100% naturais e essências selecionadas.</p>
-                        <p>Nossa missão é levar conforto, beleza e bem-estar para seu lar, criando experiências sensoriais únicas que despertam emoções e memórias especiais.</p>
+                        <p>A Transmutar Velas nasceu do amor pela arte da cera e da crença de que pequenas luzes podem transformar grandes espaços. Cada vela é cuidadosamente elaborada à mão com materiais 100% naturais e essências premium selecionadas.</p>
+                        <p>Nossa missão é levar conforto, beleza e bem-estar para seu lar, criando experiências sensoriais únicas que despertam emoções e memórias especiais. Acreditamos no poder transformador dos aromas e na magia da luz das velas.</p>
                         
                         <div class="about-stats">
                             <div class="stat-item">
@@ -228,7 +270,7 @@
                                 <p>Clientes Satisfeitos</p>
                             </div>
                             <div class="stat-item">
-                                <h4>3 Anos</h4>
+                                <h4>7 Anos</h4>
                                 <p>de Experiência</p>
                             </div>
                             <div class="stat-item">
@@ -243,7 +285,7 @@
     </section>
 
     <!-- Contato -->
-    <section id="contato" class="contact-section py-5">
+    <section id="contato" class="contact-section">
         <div class="container">
             <div class="text-center mb-5">
                 <h2 class="section-title">Entre em Contato</h2>
@@ -257,24 +299,28 @@
                             <div class="row">
                                 <div class="col-md-6">
                                     <div class="form-group">
-                                        <label class="form-label">Nome Completo *</label>
-                                        <input type="text" class="form-control" name="nome" required>
+                                        <label class="form-label" for="contato-nome">Nome Completo *</label>
+                                        <input type="text" class="form-control" id="contato-nome" name="nome" required 
+                                               placeholder="Digite seu nome completo">
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-group">
-                                        <label class="form-label">E-mail *</label>
-                                        <input type="email" class="form-control" name="email" required>
+                                        <label class="form-label" for="contato-email">E-mail *</label>
+                                        <input type="email" class="form-control" id="contato-email" name="email" required 
+                                               placeholder="seu@email.com">
                                     </div>
                                 </div>
                             </div>
                             <div class="form-group">
-                                <label class="form-label">Assunto *</label>
-                                <input type="text" class="form-control" name="assunto" required>
+                                <label class="form-label" for="contato-assunto">Assunto *</label>
+                                <input type="text" class="form-control" id="contato-assunto" name="assunto" required 
+                                       placeholder="Sobre o que você gostaria de falar?">
                             </div>
                             <div class="form-group">
-                                <label class="form-label">Mensagem *</label>
-                                <textarea class="form-control" name="mensagem" rows="5" required placeholder="Conte-nos como podemos ajudar..."></textarea>
+                                <label class="form-label" for="contato-mensagem">Mensagem *</label>
+                                <textarea class="form-control" id="contato-mensagem" name="mensagem" rows="5" required 
+                                          placeholder="Conte-nos como podemos ajudar..."></textarea>
                             </div>
                             <button type="submit" class="btn btn-primary btn-lg w-100">
                                 <i class="fas fa-paper-plane me-2"></i>Enviar Mensagem
@@ -284,23 +330,23 @@
                 </div>
             </div>
             
-            <div class="contact-info mt-5">
-                <div class="row">
-                    <div class="col-md-4 text-center">
+            <div class="contact-info">
+                <div class="row g-4">
+                    <div class="col-md-4">
                         <div class="info-item">
                             <i class="fas fa-map-marker-alt fa-2x"></i>
                             <h5>Endereço</h5>
-                            <p>São Paulo, SP<br>01234-567</p>
+                            <p>São Paulo, SP<br>Brasil</p>
                         </div>
                     </div>
-                    <div class="col-md-4 text-center">
+                    <div class="col-md-4">
                         <div class="info-item">
                             <i class="fas fa-phone fa-2x"></i>
                             <h5>Telefone</h5>
-                            <p>(11) 9999-8888<br>(11) 97777-6666</p>
+                            <p>(61) 99552-1134<br>WhatsApp disponível</p>
                         </div>
                     </div>
-                    <div class="col-md-4 text-center">
+                    <div class="col-md-4">
                         <div class="info-item">
                             <i class="fas fa-envelope fa-2x"></i>
                             <h5>E-mail</h5>
@@ -313,18 +359,24 @@
     </section>
 
     <!-- Footer -->
-    <footer class="footer py-5">
+    <footer class="footer">
         <div class="container">
-            <div class="row">
+            <div class="row g-4">
                 <div class="col-lg-4 mb-4">
                     <div class="footer-brand">
-                        <img src="images/logo.png" alt="Transmutar Velas" class="footer-logo">
+                        <img src="images/Logo_page-0001.jpg" alt="Transmutar Velas" class="footer-logo">
                         <h5>Transmutar Velas</h5>
                         <p class="tagline">Aromas que transformam</p>
                         <div class="social-links mt-3">
-                            <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
-                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                            <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" class="social-link" aria-label="Facebook" rel="noopener">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram" rel="noopener">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/5561995521134" class="social-link" aria-label="WhatsApp" rel="noopener">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -332,9 +384,9 @@
                     <div class="footer-links">
                         <h6>Links Rápidos</h6>
                         <ul>
-                            <li><a href="#home">Inicio</a></li>
+                            <li><a href="#home">Início</a></li>
                             <li><a href="#produtos">Produtos</a></li>
-                            <li><a href="#quem-somos">Quem somos</a></li>
+                            <li><a href="#quem-somos">Quem Somos</a></li>
                             <li><a href="#contato">Contato</a></li>
                             <li><a href="#" data-bs-toggle="modal" data-bs-target="#pedidosModal">Meus Pedidos</a></li>
                         </ul>
@@ -343,81 +395,81 @@
                 <div class="col-lg-4 mb-4">
                     <div class="footer-contact">
                         <h6>Contato</h6>
-                        <p><i class="fab fa-whatsapp me-2"></i> WhatsApp</p>
-                        <p><i class="fas fa-envelope me-2"></i> contato@transmutarvelas.com</p>
-                        <p><i class="fas fa-phone me-2"></i> (11) 9999-8888</p>
+                        <p><i class="fab fa-whatsapp"></i> (61) 99552-1134</p>
+                        <p><i class="fas fa-envelope"></i> contato@transmutarvelas.com</p>
+                        <p><i class="fas fa-clock"></i> Seg - Sex: 9h às 18h</p>
                     </div>
                 </div>
             </div>
             
-            <div class="footer-bottom text-center">
-                <p>&copy; 2025 Transmutar Velas — Aromas que transformam</p>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Transmutar Velas — Aromas que transformam | Todos os direitos reservados</p>
             </div>
         </div>
     </footer>
 
     <!-- Modal Cadastro -->
-    <div class="modal fade" id="cadastroModal" tabindex="-1">
+    <div class="modal fade" id="cadastroModal" tabindex="-1" aria-labelledby="cadastroModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-lg">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title">
+                    <h5 class="modal-title" id="cadastroModalLabel">
                         <i class="fas fa-user-plus me-2"></i>Criar Nova Conta
                     </h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
                 </div>
                 <div class="modal-body">
                     <form id="cadastroForm">
                         <div class="row">
                             <div class="col-md-6">
                                 <div class="mb-3">
-                                    <label class="form-label">Nome Completo *</label>
-                                    <input type="text" class="form-control" name="nome" required>
+                                    <label class="form-label" for="cadastro-nome">Nome Completo *</label>
+                                    <input type="text" class="form-control" id="cadastro-nome" name="nome" required>
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="mb-3">
-                                    <label class="form-label">E-mail *</label>
-                                    <input type="email" class="form-control" name="email" required>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="col-md-6">
-                                <div class="mb-3">
-                                    <label class="form-label">Senha *</label>
-                                    <input type="password" class="form-control" name="senha" required minlength="6">
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="mb-3">
-                                    <label class="form-label">Confirmar Senha *</label>
-                                    <input type="password" class="form-control" name="confirmar_senha" required>
+                                    <label class="form-label" for="cadastro-email">E-mail *</label>
+                                    <input type="email" class="form-control" id="cadastro-email" name="email" required>
                                 </div>
                             </div>
                         </div>
                         <div class="row">
                             <div class="col-md-6">
                                 <div class="mb-3">
-                                    <label class="form-label">Telefone</label>
-                                    <input type="tel" class="form-control" name="telefone" placeholder="(11) 99999-9999">
+                                    <label class="form-label" for="cadastro-senha">Senha *</label>
+                                    <input type="password" class="form-control" id="cadastro-senha" name="senha" required minlength="6">
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="mb-3">
-                                    <label class="form-label">CEP</label>
-                                    <input type="text" class="form-control" name="cep" placeholder="01234-567">
+                                    <label class="form-label" for="cadastro-confirmar">Confirmar Senha *</label>
+                                    <input type="password" class="form-control" id="cadastro-confirmar" name="confirmar_senha" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label class="form-label" for="cadastro-telefone">Telefone</label>
+                                    <input type="tel" class="form-control" id="cadastro-telefone" name="telefone" placeholder="(11) 99999-9999">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label class="form-label" for="cadastro-cep">CEP</label>
+                                    <input type="text" class="form-control" id="cadastro-cep" name="cep" placeholder="01234-567">
                                 </div>
                             </div>
                         </div>
                         <div class="mb-3">
-                            <label class="form-label">Endereço Completo</label>
-                            <textarea class="form-control" name="endereco" rows="3" placeholder="Rua, número, bairro, cidade..."></textarea>
+                            <label class="form-label" for="cadastro-endereco">Endereço Completo</label>
+                            <textarea class="form-control" id="cadastro-endereco" name="endereco" rows="2" placeholder="Rua, número, bairro, cidade..."></textarea>
                         </div>
                         <div class="form-check mb-3">
                             <input class="form-check-input" type="checkbox" required id="termosCheck">
                             <label class="form-check-label" for="termosCheck">
-                                Concordo com os <a href="#" class="text-primary">termos e condições</a> e <a href="#" class="text-primary">política de privacidade</a>
+                                Concordo com os <a href="#" class="text-gradient">termos e condições</a> e <a href="#" class="text-gradient">política de privacidade</a>
                             </label>
                         </div>
                         <button type="submit" class="btn btn-primary btn-lg w-100">
@@ -426,7 +478,7 @@
                     </form>
                     <div class="text-center mt-3">
                         <p class="text-muted">Já tem uma conta? 
-                            <a href="#" class="text-primary" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">Faça login aqui</a>
+                            <a href="#" class="text-gradient fw-bold" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">Faça login aqui</a>
                         </p>
                     </div>
                 </div>
@@ -435,24 +487,24 @@
     </div>
 
     <!-- Modal Login -->
-    <div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
         <div class="modal-dialog">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title">
+                    <h5 class="modal-title" id="loginModalLabel">
                         <i class="fas fa-sign-in-alt me-2"></i>Entrar na Conta
                     </h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
                 </div>
                 <div class="modal-body">
                     <form id="loginForm">
                         <div class="mb-3">
-                            <label class="form-label">E-mail *</label>
-                            <input type="email" class="form-control" name="email" required>
+                            <label class="form-label" for="login-email">E-mail *</label>
+                            <input type="email" class="form-control" id="login-email" name="email" required placeholder="seu@email.com">
                         </div>
                         <div class="mb-3">
-                            <label class="form-label">Senha *</label>
-                            <input type="password" class="form-control" name="senha" required>
+                            <label class="form-label" for="login-senha">Senha *</label>
+                            <input type="password" class="form-control" id="login-senha" name="senha" required>
                         </div>
                         <div class="form-check mb-3">
                             <input class="form-check-input" type="checkbox" id="lembrarLogin">
@@ -466,9 +518,9 @@
                     </form>
                     <div class="text-center mt-3">
                         <p class="text-muted">Não tem uma conta? 
-                            <a href="#" class="text-primary" data-bs-toggle="modal" data-bs-target="#cadastroModal" data-bs-dismiss="modal">Cadastre-se aqui</a>
+                            <a href="#" class="text-gradient fw-bold" data-bs-toggle="modal" data-bs-target="#cadastroModal" data-bs-dismiss="modal">Cadastre-se aqui</a>
                         </p>
-                        <a href="#" class="text-primary">Esqueci minha senha</a>
+                        <a href="#" class="text-gradient fw-bold">Esqueci minha senha</a>
                     </div>
                 </div>
             </div>
@@ -476,23 +528,23 @@
     </div>
 
     <!-- Modal Pedidos -->
-    <div class="modal fade" id="pedidosModal" tabindex="-1">
+    <div class="modal fade" id="pedidosModal" tabindex="-1" aria-labelledby="pedidosModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-lg">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title">
+                    <h5 class="modal-title" id="pedidosModalLabel">
                         <i class="fas fa-shopping-bag me-2"></i>Meus Pedidos
                     </h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
                 </div>
                 <div class="modal-body">
                     <div id="pedidos-lista">
-                        <div class="text-center py-4">
+                        <div class="text-center py-5">
                             <i class="fas fa-shopping-bag fa-3x text-muted mb-3"></i>
                             <h5 class="text-muted">Nenhum pedido encontrado</h5>
                             <p class="text-muted">Faça login para ver seus pedidos</p>
                             <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">
-                                Fazer Login
+                                <i class="fas fa-sign-in-alt me-2"></i>Fazer Login
                             </button>
                         </div>
                     </div>
@@ -502,14 +554,14 @@
     </div>
 
     <!-- Carrinho Modal -->
-    <div class="modal fade" id="carrinhoModal" tabindex="-1">
+    <div class="modal fade" id="carrinhoModal" tabindex="-1" aria-labelledby="carrinhoModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-lg">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title">
+                    <h5 class="modal-title" id="carrinhoModalLabel">
                         <i class="fas fa-shopping-cart me-2"></i>Seu Carrinho
                     </h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
                 </div>
                 <div class="modal-body">
                     <div id="carrinho-itens"></div>
@@ -529,111 +581,86 @@
         </div>
     </div>
 
-    <!-- Toast Container para Notificações -->
-    <div id="toast-container" class="toast-container position-fixed top-0 end-0 p-3"></div>
+    <!-- Modal Pagamento Mercado Pago -->
+    <div class="modal fade" id="pagamentoModal" tabindex="-1" aria-labelledby="pagamentoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="pagamentoModalLabel">
+                        <i class="fas fa-credit-card me-2"></i>Finalizar Pagamento
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="mercadopago-container">
+                        <!-- SDK Mercado Pago será carregado aqui -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
+    <!-- Toast Container para Notificações -->
+    <div id="toast-container" class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 9999;"></div>
+
+    <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/app.js"></script>
     
     <script>
-        // Smooth scroll para links internos
+        // Smooth scroll aprimorado para links internos
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
+                const href = this.getAttribute('href');
+                if (href && href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const offsetTop = target.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                        // Fechar navbar mobile após clicar
+                        const navCollapse = document.querySelector('.navbar-collapse');
+                        if (navCollapse && navCollapse.classList.contains('show')) {
+                            bootstrap.Collapse.getInstance(navCollapse)?.hide();
+                        }
+                    }
                 }
             });
         });
 
-        // Ativar filtros
-        function filtrarProdutos(categoria) {
-            const botoes = document.querySelectorAll('.btn-group .btn');
-            botoes.forEach(btn => btn.classList.remove('active'));
-            event.target.classList.add('active');
+        // Navbar scroll effect
+        let lastScroll = 0;
+        const navbar = document.querySelector('.navbar');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
             
-            // Implementar filtro de produtos
-            if (typeof app !== 'undefined') {
-                app.filtrarProdutos(categoria);
-            }
-        }
-
-        // Formulário de contato
-        document.getElementById('contatoForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            if (typeof app !== 'undefined') {
-                app.mostrarNotificacao('Mensagem enviada com sucesso! Entraremos em contato em breve.', 'success');
+            if (currentScroll > 100) {
+                navbar.classList.add('scrolled');
             } else {
-                alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
-            }
-            this.reset();
-        });
-
-        // Formulário de cadastro
-        document.getElementById('cadastroForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const senha = this.senha.value;
-            const confirmarSenha = this.confirmar_senha.value;
-            
-            if (senha !== confirmarSenha) {
-                if (typeof app !== 'undefined') {
-                    app.mostrarNotificacao('As senhas não coincidem!', 'error');
-                } else {
-                    alert('As senhas não coincidem!');
-                }
-                return;
+                navbar.classList.remove('scrolled');
             }
             
-            // Aqui você implementaria a chamada para a API
-            if (typeof app !== 'undefined') {
-                app.mostrarNotificacao('Cadastro realizado com sucesso! Verifique seu e-mail.', 'success');
-            } else {
-                alert('Cadastro realizado com sucesso! Verifique seu e-mail.');
-            }
-            const modal = bootstrap.Modal.getInstance(document.getElementById('cadastroModal'));
-            modal.hide();
-            this.reset();
+            lastScroll = currentScroll;
         });
 
-        // Formulário de login
-        document.getElementById('loginForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            // Aqui você implementaria a chamada para a API
-            if (typeof app !== 'undefined') {
-                app.mostrarNotificacao('Login realizado com sucesso!', 'success');
-            } else {
-                alert('Login realizado com sucesso!');
-            }
-            const modal = bootstrap.Modal.getInstance(document.getElementById('loginModal'));
-            modal.hide();
-            this.reset();
-        });
-
-        // Funções globais
-        function abrirCarrinho() {
-            if (typeof app !== 'undefined') {
-                app.renderizarCarrinho();
-                new bootstrap.Modal(document.getElementById('carrinhoModal')).show();
-            }
+        // Lazy loading para imagens
+        if ('loading' in HTMLImageElement.prototype) {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            images.forEach(img => {
+                img.src = img.src;
+            });
         }
 
-        function finalizarCompra() {
-            if (typeof app !== 'undefined') {
-                app.finalizarCompra();
-            }
-        }
-
-        // Inicializar app quando DOM estiver carregado
-        document.addEventListener('DOMContentLoaded', function() {
-            // Verificar se o app.js foi carregado
-            if (typeof TransmutarVelas !== 'undefined') {
-                window.app = new TransmutarVelas();
-            }
-        });
+        // Performance: Preload critical resources
+        const preloadLink = document.createElement('link');
+        preloadLink.rel = 'preload';
+        preloadLink.as = 'style';
+        preloadLink.href = 'css/style.css';
+        document.head.appendChild(preloadLink);
     </script>
 </body>
 </html>
